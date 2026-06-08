@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+ul ,ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+.header{
+    padding: 40px 0;
+    background-color: teal;
+}
+.menu ul{
+    display: flex;
+    justify-content: center;
+    column-gap: 20px;
+
+
+}
+.menu ul li a{
+    color: white;
+    text-transform: uppercase;
+    font-size: 20px;
+    transition:all linear .4s;
+    
+}
+.menu ul li a:hover{
+    color: brown;
+}
+.banner{
+    background: url(../images/neymar.avif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+.overly{
+    padding: 250px 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+.overly h1{
+    color: yellowgreen;
+    text-transform: uppercase;
+    font-size: 25px;
+    font-weight: 800;
+    display: inline-block;
+    position: relative;
+}
+.overly h1::before{
+    height: 4px;
+    width: 50px;
+    background-color: blue;
+    bottom: 0;
+    left: 0;
+    content:"" ;
+    position: absolute;
+    box-shadow: -60px -10px 0 0 brown;
+}
+.overly h1::after{
+        height: 4px;
+    width: 50px;
+    background-color: blue;
+    right: 0;
+    top: 0;
+    content:"" ;
+    position: absolute;
+    box-shadow: 60px 10px 0 0 brown;
+
+
+}
